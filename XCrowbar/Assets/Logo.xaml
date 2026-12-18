@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <DrawingImage x:Key="XCrowbarLogo">
+  <DrawingImage.Drawing>
+   <DrawingGroup>
+    <GeometryDrawing Brush="#87ECAF">
+     <GeometryDrawing.Geometry>
+      <RectangleGeometry Rect="0,0,380,380" RadiusX="74" RadiusY="74"/>
+     </GeometryDrawing.Geometry>
+    </GeometryDrawing>
+    <!-- Even-odd fill cuts the pry bar out of the X. -->
+    <GeometryDrawing Brush="#12261E" Geometry="F0
+      M40,55 H145 L191,120 L238,55 H342 V128 L277,203 L342,313 V325 H235
+      L191,258 L141,325 H40 V301 L123,186 Z
+      M78,303 L86,276 L96,270 L236,99
+      C258,72 307,84 307,120 C307,135 300,146 288,151
+      C297,118 273,101 255,123 L126,282 L120,294 Z"/>
+   </DrawingGroup>
+  </DrawingImage.Drawing>
+ </DrawingImage>
+</ResourceDictionary>

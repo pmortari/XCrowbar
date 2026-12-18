@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../XCrowbar.Core/XCrowbar.Core.csproj" />
+    <ProjectReference Include="../XCrowbar.Steam/XCrowbar.Steam.csproj" />
+    <ProjectReference Include="../XCrowbar.Discovery/XCrowbar.Discovery.csproj" />
+    <ProjectReference Include="../XCrowbar.Launcher/XCrowbar.Launcher.csproj" />
+  </ItemGroup>
+</Project>

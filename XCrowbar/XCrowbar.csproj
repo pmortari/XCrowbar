@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseAppHost>true</UseAppHost>
+    <ApplicationIcon>Assets\XCrowbar.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\XCrowbar.ico" />
+    <ProjectReference Include="../XCrowbar.Steam/XCrowbar.Steam.csproj" />
+    <ProjectReference Include="../XCrowbar.Discovery/XCrowbar.Discovery.csproj" />
+    <ProjectReference Include="../XCrowbar.Launcher/XCrowbar.Launcher.csproj" />
+  </ItemGroup>
+</Project>

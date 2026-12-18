@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../XCrowbar.Core/XCrowbar.Core.csproj" />
+    <ProjectReference Include="../XCrowbar.Discovery/XCrowbar.Discovery.csproj" />
+  </ItemGroup>
+</Project>

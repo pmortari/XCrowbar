@@ -1,0 +1,84 @@
+<Window x:Class="XCrowbar.AboutWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="About XCrowbar" Icon="Assets/XCrowbar.ico"
+ WindowStartupLocation="CenterOwner" ResizeMode="NoResize" ShowInTaskbar="False"
+ Width="440" SizeToContent="Height" UseLayoutRounding="True"
+ Background="#101419" Foreground="#F4F7FC" FontFamily="Segoe UI" FontSize="14">
+ <Window.Resources>
+  <ResourceDictionary>
+   <ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="Assets/Logo.xaml"/>
+   </ResourceDictionary.MergedDictionaries>
+  <Style TargetType="Hyperlink">
+   <Setter Property="Foreground" Value="#91C8FF"/>
+   <Setter Property="TextDecorations" Value="{x:Null}"/>
+   <Style.Triggers>
+    <Trigger Property="IsMouseOver" Value="True">
+     <Setter Property="TextDecorations" Value="Underline"/>
+    </Trigger>
+   </Style.Triggers>
+  </Style>
+  <Style x:Key="Label" TargetType="TextBlock">
+   <Setter Property="Foreground" Value="#ACB9C9"/>
+   <Setter Property="Margin" Value="0,0,14,0"/>
+  </Style>
+  </ResourceDictionary>
+ </Window.Resources>
+ <StackPanel Margin="26,24">
+  <StackPanel Orientation="Horizontal">
+   <Image Source="{StaticResource XCrowbarLogo}" Width="52" Height="52"/>
+   <TextBlock Text="XCrowbar" FontSize="24" FontWeight="SemiBold" VerticalAlignment="Center" Margin="15,0,0,0"/>
+  </StackPanel>
+  <TextBlock TextWrapping="Wrap" LineHeight="21" Margin="0,18,0,20" Foreground="#D6DFEB"
+    Text="Add installed Xbox and Microsoft Store games to your Steam library and launch them directly from Steam."/>
+  <Border Background="#1A212B" CornerRadius="9" Padding="16">
+   <Grid>
+    <Grid.ColumnDefinitions>
+     <ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/>
+    </Grid.ColumnDefinitions>
+    <Grid.RowDefinitions>
+     <RowDefinition Height="Auto"/><RowDefinition Height="12"/>
+     <RowDefinition Height="Auto"/><RowDefinition Height="12"/>
+     <RowDefinition Height="Auto"/><RowDefinition Height="12"/>
+     <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+    <TextBlock Style="{StaticResource Label}" Text="Developer"/>
+    <TextBlock Grid.Column="1" Text="Phillip Mortari" FontWeight="SemiBold"/>
+    <TextBlock Grid.Row="2" Style="{StaticResource Label}" Text="GitHub"/>
+    <TextBlock Grid.Row="2" Grid.Column="1">
+     <Hyperlink NavigateUri="https://github.com/pmortari" RequestNavigate="OpenLink">github.com/pmortari</Hyperlink>
+    </TextBlock>
+    <TextBlock Grid.Row="4" Style="{StaticResource Label}" Text="Email"/>
+    <TextBlock Grid.Row="4" Grid.Column="1">
+     <Hyperlink NavigateUri="mailto:pmortari@gmail.com" RequestNavigate="OpenLink">pmortari@gmail.com</Hyperlink>
+    </TextBlock>
+    <TextBlock Grid.Row="6" Style="{StaticResource Label}" Text="License"/>
+    <TextBlock Grid.Row="6" Grid.Column="1" TextWrapping="Wrap">
+     <Hyperlink NavigateUri="https://www.gnu.org/licenses/gpl-3.0.html" RequestNavigate="OpenLink">GNU General Public License v3.0</Hyperlink>
+    </TextBlock>
+   </Grid>
+  </Border>
+  <TextBlock TextWrapping="Wrap" LineHeight="21" Margin="0,16,0,0" Foreground="#D6DFEB">
+   Suggestions and bug reports are welcome!<LineBreak/>
+   <Hyperlink NavigateUri="https://github.com/pmortari/XCrowbar/issues" RequestNavigate="OpenLink">Share an idea or report a bug on GitHub</Hyperlink>
+  </TextBlock>
+  <TextBlock TextWrapping="Wrap" FontSize="12" LineHeight="17" Foreground="#ACB9C9" Margin="0,16,0,0"
+    Text="XCrowbar is an independent, open-source application and is not affiliated with, endorsed by, or sponsored by Microsoft Corporation or Valve Corporation. Xbox and Microsoft Store are trademarks of Microsoft Corporation. Steam is a trademark of Valve Corporation. All trademarks belong to their respective owners."/>
+  <Button HorizontalAlignment="Right" Margin="0,20,0,0" IsCancel="True" IsDefault="True" Click="CloseAbout"
+    Foreground="#0C231A" FontWeight="SemiBold" Content="Close" Cursor="Hand">
+   <Button.Template>
+    <ControlTemplate TargetType="Button">
+     <Border x:Name="Surface" CornerRadius="7" Background="#87ECAF" Padding="26,9">
+      <ContentPresenter HorizontalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True">
+       <Setter TargetName="Surface" Property="Background" Value="#A5F5C4"/>
+      </Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Button.Template>
+  </Button>
+ </StackPanel>
+</Window>
